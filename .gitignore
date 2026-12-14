@@ -1,0 +1,9 @@
+# Data pribadi, jangan pernah di-commit
+*.xlsx
+*.csv
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
